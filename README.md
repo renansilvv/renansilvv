@@ -20,7 +20,7 @@ Estou construindo uma base em análise de dados com foco em projetos que respond
 
 ## Projetos em destaque
 
-### 🛒 [Análise de Comportamento e Retenção de Clientes](https://github.com/renansilvv/customerBehaviorAnalysis)
+### [Análise de Comportamento e Retenção de Clientes](https://github.com/renansilvv/customerBehaviorAnalysis)
 Projeto completo de análise de clientes sobre o dataset da **Olist** (e-commerce brasileiro).
 Pipeline construído com PostgreSQL + SQLAlchemy + Pandas + Power BI, do dado bruto ao dashboard executivo.
 
@@ -44,7 +44,6 @@ Dashboard interativo entregue em Power BI com visão geográfica e análise de c
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=renansilvv&show_icons=true&hide_border=true&count_private=true&hide=prs&title_color=333&icon_color=555&text_color=555&bg_color=ffffff" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renansilvv&layout=compact&hide_border=true&title_color=333&text_color=555&bg_color=ffffff" />
 </div>
-
 ---
 
 ## Contato
