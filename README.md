@@ -38,14 +38,6 @@ Dashboard interativo entregue em Power BI com visão geográfica e análise de c
 
 ---
 
-## GitHub Stats
-
-<div align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=renansilvv&show_icons=true&hide_border=true&count_private=true&hide=prs&title_color=333&icon_color=555&text_color=555&bg_color=ffffff" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renansilvv&layout=compact&hide_border=true&title_color=333&text_color=555&bg_color=ffffff" />
-</div>
----
-
 ## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renansilvv)
